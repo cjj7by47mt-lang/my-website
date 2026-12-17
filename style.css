@@ -1,0 +1,76 @@
+
+/* GENERAL WEBSITE DESIGN */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+
+header {
+    background-color: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* NAVIGATION BAR */
+
+nav {
+    background-color: #182943;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin: 5px;
+}
+
+nav a:hover {
+    background-color: #49678f;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 80%;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+    min-height: 400px;
+}
+
+h1, h2 {
+    color: #263b5e;
+}
+
+/* IMAGES */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* LINKS */
+
+a {
+    color: #49678f;
+}
